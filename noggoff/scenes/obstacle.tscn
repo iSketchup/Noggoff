@@ -1,0 +1,19 @@
+[gd_scene format=3 uid="uid://djles6ulf8he8"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_jc8lq"]
+size = Vector2(183, 46)
+
+[sub_resource type="DrawableTexture2D" id="DrawableTexture2D_pegj4"]
+
+[node name="Obstacle" type="Node2D" unique_id=1501811656]
+
+[node name="StaticBody2D" type="StaticBody2D" parent="." unique_id=1445950656]
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="StaticBody2D" unique_id=1810729733]
+position = Vector2(0.5, 0)
+shape = SubResource("RectangleShape2D_jc8lq")
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=1719354363]
+position = Vector2(0, -4.7683716e-07)
+scale = Vector2(2.875, 0.75)
+texture = SubResource("DrawableTexture2D_pegj4")

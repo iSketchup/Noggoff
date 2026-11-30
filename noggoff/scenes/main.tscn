@@ -1,6 +1,7 @@
 [gd_scene format=3 uid="uid://bwbc22snf8tp7"]
 
-[ext_resource type="PackedScene" uid="uid://byu4jddtq2uv4" path="res://scenes/Figure.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://byu4jddtq2uv4" path="res://scenes/figure.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://djles6ulf8he8" path="res://scenes/obstacle.tscn" id="2_0wfyh"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_hxer5"]
 friction = 0.0
@@ -43,3 +44,14 @@ shape = SubResource("WorldBoundaryShape2D_pwdul")
 
 [node name="Figure" parent="." unique_id=680940300 instance=ExtResource("1_o5qli")]
 position = Vector2(405, 229)
+
+[node name="Obstacle" parent="." unique_id=1501811656 instance=ExtResource("2_0wfyh")]
+position = Vector2(397, 53)
+
+[node name="Obstacle2" parent="." unique_id=852291991 instance=ExtResource("2_0wfyh")]
+position = Vector2(386, 513)
+
+[node name="Obstacle3" parent="." unique_id=1163967641 instance=ExtResource("2_0wfyh")]
+position = Vector2(237, 511.00006)
+rotation = 1.5707964
+skew = 1.0768682
