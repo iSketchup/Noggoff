@@ -14,7 +14,6 @@ func _ready() -> void:
 
 
 func _input(event: InputEvent) -> void:
-
 	if event is InputEventKey:
 		if event.keycode == KEY_SPACE:
 			linear_velocity = Vector2.ZERO

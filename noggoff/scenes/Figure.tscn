@@ -1,7 +1,7 @@
 [gd_scene format=3 uid="uid://byu4jddtq2uv4"]
 
 [ext_resource type="Script" uid="uid://ctaqadsyooe2p" path="res://scripts/figure.gd" id="1_muxo5"]
-[ext_resource type="PackedScene" uid="uid://cyb1a4vcqave2" path="res://scenes/Flicker.tscn" id="2_muxo5"]
+[ext_resource type="PackedScene" uid="uid://cyb1a4vcqave2" path="res://scenes/flicker.tscn" id="2_muxo5"]
 [ext_resource type="Texture2D" uid="uid://cce3evsdvehnn" path="res://assets/jnhghgifyd.png" id="2_wc1d8"]
 
 [sub_resource type="PhysicsMaterial" id="PhysicsMaterial_wc1d8"]
